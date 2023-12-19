@@ -17,14 +17,14 @@ Welcome to the System-Design wiki!
 ***
 
 * Algorithms You Should Know Before System Design Interviews - https://www.youtube.com/watch?v=xbgzl2maQUU
-1. Consistent Hashing
-1. GeoHash
-1. QuadTree
-1. Leaky Bucket
-1. Token Bucket
-1. Trie
-1. Bloom Filter
-1.Raft/Paxos
+1. Consistent Hashing - Balance the load within cluster of services
+1. GeoHash - Location based services
+1. QuadTree - Location based services
+1. Leaky Bucket - Rate Limiter
+1. Token Bucket - Rate Limiter
+1. Trie - Search autocomplete
+1. Bloom Filter - Quick check if element exists
+1. Raft/Paxos - Consensus Algorithms
 
 ***
  
