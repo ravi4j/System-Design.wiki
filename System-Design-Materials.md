@@ -16,5 +16,15 @@ Welcome to the System-Design wiki!
 
 ***
 
- 
+* Algorithms You Should Know Before System Design Interviews - https://www.youtube.com/watch?v=xbgzl2maQUU
+1. Consistent Hashing
+1. GeoHash
+1. QuadTree
+1. Leaky Bucket
+1. Token Bucket
+1. Trie
+1. Bloom Filter
+1.Raft/Paxos
+
+***
  
